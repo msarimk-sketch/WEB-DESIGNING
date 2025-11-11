@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Tables Example</title>
+    <style>
+        table {
+            width: 60%;
+            border-collapse: collapse; /* Merges border lines */
+            margin: 20px auto;
+        }
+        th, td {
+            border: 1px solid black;  /* Border for each cell */
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: lightblue;  /* Header background */
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;   /* Light gray for even rows */
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align:center;">CSS Table Example</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Ayan</td>
+            <td>HTML</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Riya</td>
+            <td>CSS</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Arjun</td>
+            <td>JavaScript</td>
+            <td>80</td>
+        </tr>
+    </table>
+
+</body>
+</html>

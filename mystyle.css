@@ -1,0 +1,26 @@
+/* Simple CSS for background and text styling */
+
+body {
+    background-color: #f0f8ff;      /* Light background color */
+    color: #222222;                 /* Dark text color */
+    font-family: Arial, sans-serif; /* Clean readable font */
+    text-align: center;             /* Center align text */
+}
+
+h1, h2, h3 {
+    color: #1573d1;                 /* Dark blue headings */
+}
+
+p {
+    color: #1d1c1c;                 /* Paragraph text color */
+    font-size: 18px;                /* Slightly larger text */
+}
+
+a {
+    color: #f78707;                 /* Blue link color */
+    text-decoration: none;          /* Remove underline */
+}
+
+a:hover {
+    color: #d85e0c;                 /* Change link color on hover */
+}
